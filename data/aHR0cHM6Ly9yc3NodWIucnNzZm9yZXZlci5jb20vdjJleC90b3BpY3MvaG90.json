@@ -1,0 +1,99 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/v2ex/topics/hot",
+  "title": "V2EX-最热主题",
+  "description": "V2EX-最热主题 - Powered by RSSHub",
+  "link": "https://www.v2ex.com/",
+  "items": [
+    {
+      "title": "现金 100 个，房贷还有 75 个，能买 20 多万的车吗？买个 der",
+      "link": "https://www.v2ex.com/t/1262221",
+      "pubDate": "Fri, 04 Dec 2026 08:28:00 GMT",
+      "isoDate": "2026-12-04T08:28:00.000Z",
+      "content": "xntop: <p>车是五年免息，首付也就六七万，单未来可能失业，纠结能不能买。算一下用车成本还是比较高，而且电车贬值超级快，保值率基本腰斩。</p>\n",
+      "contentSnippet": "xntop: \n车是五年免息，首付也就六七万，单未来可能失业，纠结能不能买。算一下用车成本还是比较高，而且电车贬值超级快，保值率基本腰斩。",
+      "creator": "xntop",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "求美区苹果官网礼品卡带下单",
+      "link": "https://www.v2ex.com/t/1262216",
+      "pubDate": "Fri, 04 Dec 2026 08:06:45 GMT",
+      "isoDate": "2026-12-04T08:06:45.000Z",
+      "content": "zaneon: <p>我自己的卡一直被拒付，求代下单<br>\n一单给 30 辛苦费，可以走咸鱼<br>\nv: eWRrMTIzNA==</p>\n",
+      "contentSnippet": "zaneon: \n我自己的卡一直被拒付，求代下单\n一单给 30 辛苦费，可以走咸鱼\nv: eWRrMTIzNA==",
+      "creator": "zaneon",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Gemini Jio Pro 突然被终止了",
+      "link": "https://www.v2ex.com/t/1262211",
+      "pubDate": "Fri, 04 Dec 2026 08:03:21 GMT",
+      "isoDate": "2026-12-04T08:03:21.000Z",
+      "content": "zyt3: <p>突然收到邮件，说 Jio Pro 终止了，然后还让我找 Jio review。发生神魔事了</p>\n<p><img alt=\"\" class=\"embedded_image\" loading=\"lazy\" referrerpolicy=\"no-referrer\" rel=\"noreferrer\" src=\"https://i.imgur.com/8cnH4Qz.png\"></p>\n",
+      "contentSnippet": "zyt3: \n突然收到邮件，说 Jio Pro 终止了，然后还让我找 Jio review。发生神魔事了",
+      "creator": "zyt3",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "我们做了一款全新的防火墙 Cybrave OS，邀请大家内测",
+      "link": "https://www.v2ex.com/t/1262195",
+      "pubDate": "Fri, 04 Dec 2026 07:34:29 GMT",
+      "isoDate": "2026-12-04T07:34:29.000Z",
+      "content": "cybrave: <p>在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。</p>\n<p>对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。</p>\n<h3><strong>内测招募</strong></h3>\n<p>本次开放 <strong>20 个内测名额</strong>，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。</p>\n<p>参与内测并提供有效反馈的朋友，<strong>将免费获得个人正式版授权</strong>。</p>\n<h3><strong>主要技术特点</strong></h3>\n<ul>\n<li>高性能向量化数据平面</li>\n<li>有状态深度报文检测（DPI）、应用识别与网络流量可视化</li>\n<li>基于 bootc 的不可变操作系统，支持原子化升级</li>\n<li>基于 Git 的配置版本管理，支持变更追溯与回滚</li>\n<li>现代化 Web UI，支持 MFA</li>\n<li>提供 CLI，支持 AI Agent 配置和管理防火墙</li>\n</ul>\n<h3><strong>最低硬件要求</strong></h3>\n<p>x86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。</p>\n<ul>\n<li>官网：<a href=\"https://www.cybrave.com/\" rel=\"nofollow\">https://www.cybrave.com/</a></li>\n<li>安装指南：<a href=\"https://docs.cybrave.com/zh/docs/getting-started/installation\" rel=\"nofollow\">https://docs.cybrave.com/zh/docs/getting-started/installation</a></li>\n</ul>\n<p>Cybrave OS 不是 OpenWrt 二次开发，或者 iptables 套壳，而是基于 VPP 构建数据平面。</p>\n<p>如果你玩腻了 pfSense 和 OPNsense，欢迎来体验我们对防火墙的理解。</p>\n<p>功能建议、使用体验、Bug 反馈，我们都非常欢迎。</p>\n<p><a href=\"https://i.v2ex.co/24Tr7ht2.png\" target=\"_blank\" title=\"在新窗口打开图片 24Tr7ht2.png\"><img class=\"embedded_image\" src=\"https://i.v2ex.co/24Tr7ht2.png\" referrerpolicy=\"no-referrer\"></a></p>\n",
+      "contentSnippet": "cybrave: \n在用过几十款防火墙之后，我们做了 Cybrave OS，一款快速、专业、易用的网络防火墙。面对 AI 驱动的自动化攻击，我们也想给防守侧的 AI Agent 一件趁手的武器。\n对于个人用户，可以用它接管家庭网络，看清每台设备的网络行为，管理网络访问，保护个人隐私。\n内测招募\n本次开放 20 个内测名额，采用邀请制。感兴趣的朋友请在评论区留下邮箱（ 建议 Base64 ），我们会把邀请发到邮箱。\n参与内测并提供有效反馈的朋友，将免费获得个人正式版授权。\n主要技术特点\n高性能向量化数据平面\n有状态深度报文检测（DPI）、应用识别与网络流量可视化\n基于 bootc 的不可变操作系统，支持原子化升级\n基于 Git 的配置版本管理，支持变更追溯与回滚\n现代化 Web UI，支持 MFA\n提供 CLI，支持 AI Agent 配置和管理防火墙\n最低硬件要求\nx86_64 四核 CPU、4 GB 内存、16 GB 磁盘、3 个网口，支持物理机和虚拟机部署。\n官网：https://www.cybrave.com/\n安装指南：https://docs.cybrave.com/zh/docs/getting-started/installation\nCybrave OS 不是 OpenWrt 二次开发，或者 iptables 套壳，而是基于 VPP 构建数据平面。\n如果你玩腻了 pfSense 和 OPNsense，欢迎来体验我们对防火墙的理解。\n功能建议、使用体验、Bug 反馈，我们都非常欢迎。",
+      "creator": "cybrave",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "在金融公司上班，仿佛回到了原始人时代",
+      "link": "https://www.v2ex.com/t/1262179",
+      "pubDate": "Fri, 04 Dec 2026 07:07:36 GMT",
+      "isoDate": "2026-12-04T07:07:36.000Z",
+      "content": "x97bgt: <p>入职了一家金融公司。所有的服务器都无法连接外网，软件要从本机拷贝进去（已经大家的默认操作）。如果要申请 IT 帮忙装，一是好几层的审核，二是 IT 也不大情愿。这段时间就是一直在笔记本下安装包，然后手工传进去操作。我人麻了。</p>\n",
+      "contentSnippet": "x97bgt: \n入职了一家金融公司。所有的服务器都无法连接外网，软件要从本机拷贝进去（已经大家的默认操作）。如果要申请 IT 帮忙装，一是好几层的审核，二是 IT 也不大情愿。这段时间就是一直在笔记本下安装包，然后手工传进去操作。我人麻了。",
+      "creator": "x97bgt",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "workbuddy 这种中转产品的优势在哪？",
+      "link": "https://www.v2ex.com/t/1262166",
+      "pubDate": "Fri, 04 Dec 2026 06:31:27 GMT",
+      "isoDate": "2026-12-04T06:31:27.000Z",
+      "content": "shuxge1223: <p>办公室新来的领导迷上了 workbuddy，这种东西我个人感觉本身就是个模型中转套皮。除了免费送积分 它的优势是啥？生态也就是所谓的 skill 遍地都是野不是非得用它的。</p>\n",
+      "contentSnippet": "shuxge1223: \n办公室新来的领导迷上了 workbuddy，这种东西我个人感觉本身就是个模型中转套皮。除了免费送积分 它的优势是啥？生态也就是所谓的 skill 遍地都是野不是非得用它的。",
+      "creator": "shuxge1223",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "要不要从 iOS18 升级到 iOS27 系统？",
+      "link": "https://www.v2ex.com/t/1262160",
+      "pubDate": "Fri, 04 Dec 2026 06:23:55 GMT",
+      "isoDate": "2026-12-04T06:23:55.000Z",
+      "content": "z1s23: <p>手里这台是 iPhone16 Pro Max，目前运行 iOS18 良好，但是偶尔会遇到个别 app 有点 bug，请问要不要升级到 27 系统啊？主要还不打适应新的 UI，另外这个新的系统流畅吗？</p>\n",
+      "contentSnippet": "z1s23: \n手里这台是 iPhone16 Pro Max，目前运行 iOS18 良好，但是偶尔会遇到个别 app 有点 bug，请问要不要升级到 27 系统啊？主要还不打适应新的 UI，另外这个新的系统流畅吗？",
+      "creator": "z1s23",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "P=NP 被证明了真的会有颠覆性影响？",
+      "link": "https://www.v2ex.com/t/1262146",
+      "pubDate": "Fri, 04 Dec 2026 05:57:01 GMT",
+      "isoDate": "2026-12-04T05:57:01.000Z",
+      "content": "tmtstudio: <p>就算是构造性证明，找到算法需要的计算量也很大吧，这波是不是又是币圈割韭菜呢</p>\n",
+      "contentSnippet": "tmtstudio: \n就算是构造性证明，找到算法需要的计算量也很大吧，这波是不是又是币圈割韭菜呢",
+      "creator": "tmtstudio",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "假如公司要求程序员签团播协议，每天直播写代码 8 小时，合法吗",
+      "link": "https://www.v2ex.com/t/1262138",
+      "pubDate": "Fri, 04 Dec 2026 05:27:34 GMT",
+      "isoDate": "2026-12-04T05:27:34.000Z",
+      "content": "zhengfan2016: <p>如题，程序员签团播协议，每天直播写代码 8 小时，然后有个摄像头对着员工和屏幕，如果直播干和写代码无关的事情或者长时间没在工位上直播，直播间人气值会掉，超管还会对直播间进行警告，直播收益(工资)是和直播间人气值成正比挂钩的。</p>\n<p>然后离职不仅没有赔偿，还需要赔偿公司 30w 的高额违约金</p>\n<p>然后大概整个架构是这样的：程序员为甲方编写项目，然后和 b 公司签订的团播协议，在 b 的场地进行“直播”，然后直播平台是 c 平台，超管是 c 公司的人，c 公司使用 ai 监督每个直播间，通过识别直播间内容，进行人气值计算。最后工资通过甲方打给 c 公司，c 公司作为直播奖励打给 b 公司，b 公司抽一部分后发给程序员</p>\n",
+      "contentSnippet": "zhengfan2016: \n如题，程序员签团播协议，每天直播写代码 8 小时，然后有个摄像头对着员工和屏幕，如果直播干和写代码无关的事情或者长时间没在工位上直播，直播间人气值会掉，超管还会对直播间进行警告，直播收益(工资)是和直播间人气值成正比挂钩的。\n然后离职不仅没有赔偿，还需要赔偿公司 30w 的高额违约金\n然后大概整个架构是这样的：程序员为甲方编写项目，然后和 b 公司签订的团播协议，在 b 的场地进行“直播”，然后直播平台是 c 平台，超管是 c 公司的人，c 公司使用 ai 监督每个直播间，通过识别直播间内容，进行人气值计算。最后工资通过甲方打给 c 公司，c 公司作为直播奖励打给 b 公司，b 公司抽一部分后发给程序员",
+      "creator": "zhengfan2016",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T05:19:38.207Z"
+}
