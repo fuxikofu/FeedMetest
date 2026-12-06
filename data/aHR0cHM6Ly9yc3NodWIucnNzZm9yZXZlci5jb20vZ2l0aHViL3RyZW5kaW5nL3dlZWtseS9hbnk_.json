@@ -1,0 +1,159 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "anthropics/formal-math",
+      "link": "https://github.com/anthropics/formal-math",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3e15247afde7964b8ebb2036e0448739aaef25f35b852c69c349a90466093ac1/anthropics/formal-math\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Lean<br>Stars: 2090<br>Forks: 269",
+      "contentSnippet": "Language: Lean\nStars: 2090\nForks: 269",
+      "creator": "anthropics",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f1946142904009555bc9b8f23f0d390d0c2eef728480cf2eb7c2c26abf03bcf0/VoltAgent/awesome-design-md\" referrerpolicy=\"no-referrer\"><br>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.<br><br>Language: Unknown<br>Stars: 135510<br>Forks: 14872",
+      "contentSnippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\nLanguage: Unknown\nStars: 135510\nForks: 14872",
+      "creator": "VoltAgent",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "p-e-w/heretic",
+      "link": "https://github.com/p-e-w/heretic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b4a17158d84b5f818fa7efd74fae7294d8d8113cc4a55717051cf7d3bda581c5/p-e-w/heretic\" referrerpolicy=\"no-referrer\"><br>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more<br><br>Language: Python<br>Stars: 45875<br>Forks: 8857",
+      "contentSnippet": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\nLanguage: Python\nStars: 45875\nForks: 8857",
+      "creator": "p-e-w",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "link": "https://github.com/mvanhorn/last30days-skill",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/61e8a1407ddaea9130796ab790284690fad0e5d30a201e02389806994c6d2a99/mvanhorn/last30days-skill\" referrerpolicy=\"no-referrer\"><br>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.<br><br>Language: Python<br>Stars: 81299<br>Forks: 7562",
+      "contentSnippet": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\nLanguage: Python\nStars: 81299\nForks: 7562",
+      "creator": "mvanhorn",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "zhouxiaoka/autoclip",
+      "link": "https://github.com/zhouxiaoka/autoclip",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/aed7736b7323e6ea55124b9a3e1c6d5a5b17b0c0063175a90e69abc448b74b4e/zhouxiaoka/autoclip\" referrerpolicy=\"no-referrer\"><br>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。<br><br>Language: Python<br>Stars: 22525<br>Forks: 3123",
+      "contentSnippet": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。\nLanguage: Python\nStars: 22525\nForks: 3123",
+      "creator": "zhouxiaoka",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a0baf84b0e19b82edb5444afea4ac2cf20e8f9e2b87788f1b6e6e4a6db6ce45d/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 159592<br>Forks: 10298",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 159592\nForks: 10298",
+      "creator": "stablyai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 18857<br>Forks: 1368",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 18857\nForks: 1368",
+      "creator": "thesysdev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "elementalsouls/Claude-BugHunter",
+      "link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1229774092/93703d75-077c-4a14-b580-e2374741fe3d\" referrerpolicy=\"no-referrer\"><br>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.<br><br>Language: Python<br>Stars: 35755<br>Forks: 3534",
+      "contentSnippet": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.\nLanguage: Python\nStars: 35755\nForks: 3534",
+      "creator": "elementalsouls",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "kunkundi/crossdesk",
+      "link": "https://github.com/kunkundi/crossdesk",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3a9666a09548e13a58d689cf613f5d652bb174753b0277433e623e7edceb24bd/kunkundi/crossdesk\" referrerpolicy=\"no-referrer\"><br>A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。<br><br>Language: C++<br>Stars: 11994<br>Forks: 1333",
+      "contentSnippet": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。\nLanguage: C++\nStars: 11994\nForks: 1333",
+      "creator": "kunkundi",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "link": "https://github.com/cathrynlavery/diagram-design",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/8b33190de08efcaf52605a1c4d5a02af9583da9ac422fb3e86c58b4ab30ac83d/cathrynlavery/diagram-design\" referrerpolicy=\"no-referrer\"><br>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.<br><br>Language: HTML<br>Stars: 79788<br>Forks: 5607",
+      "contentSnippet": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nLanguage: HTML\nStars: 79788\nForks: 5607",
+      "creator": "cathrynlavery",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b9c6395d22eb3ec0e7e9ef16838db0089399c18bf2c717100625e7d9a20a2d58/obra/superpowers\" referrerpolicy=\"no-referrer\"><br>An agentic skills framework &amp; software development methodology that works.<br><br>Language: Shell<br>Stars: 333667<br>Forks: 29923",
+      "contentSnippet": "An agentic skills framework & software development methodology that works.\nLanguage: Shell\nStars: 333667\nForks: 29923",
+      "creator": "obra",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "yc-software/qm",
+      "link": "https://github.com/yc-software/qm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f34c0f1af460d2a7775ed86e095a8a1488130d7e52ff23d1ee90350f1dba574c/yc-software/qm\" referrerpolicy=\"no-referrer\"><br>Multiplayer agent harness for teams<br><br>Language: TypeScript<br>Stars: 16390<br>Forks: 2032",
+      "contentSnippet": "Multiplayer agent harness for teams\nLanguage: TypeScript\nStars: 16390\nForks: 2032",
+      "creator": "yc-software",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://avatars.githubusercontent.com/u/126759922?s=400&amp;v=4\" referrerpolicy=\"no-referrer\"><br>Cursor plugin specification and official plugins<br><br>Language: TypeScript<br>Stars: 22039<br>Forks: 2771",
+      "contentSnippet": "Cursor plugin specification and official plugins\nLanguage: TypeScript\nStars: 22039\nForks: 2771",
+      "creator": "cursor",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b4ed7b96340a5c0c043275cdff408553486104acaec727c7e4fd3c9fef62f411/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 91492<br>Forks: 39678",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 91492\nForks: 39678",
+      "creator": "bitcoin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "google-labs-code/stitch-skills",
+      "link": "https://github.com/google-labs-code/stitch-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/311d8dc4e32a863428461d4279ff54c9a4f326d05407438d723cc50b4426bc9a/google-labs-code/stitch-skills\" referrerpolicy=\"no-referrer\"><br>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.<br><br>Language: TypeScript<br>Stars: 16899<br>Forks: 1938",
+      "contentSnippet": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.\nLanguage: TypeScript\nStars: 16899\nForks: 1938",
+      "creator": "google-labs-code",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-06T14:54:22.564Z"
+}

@@ -1,0 +1,129 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "Niko1221/Strata",
+      "link": "https://github.com/Niko1221/Strata",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/bcdf76e2b923e5b8456da28dc166c51efa9565e14670dbb1a9c7aef49cd43b45/Niko1221/Strata\" referrerpolicy=\"no-referrer\"><br>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.<br><br>Language: C++<br>Stars: 52961<br>Forks: 6101",
+      "contentSnippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nLanguage: C++\nStars: 52961\nForks: 6101",
+      "creator": "Niko1221",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d248e7a6d1dfa116f27a70419273af2bce0dcfa97723010176b1d7c448bbcb86/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 91491<br>Forks: 39678",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 91491\nForks: 39678",
+      "creator": "bitcoin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c1e20c8e07ff32018dbbdc4e2b23f0cf536bf2bca6297c14a7a2e3ed3f1c3ed4/andrewyng/openworker\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Python<br>Stars: 21142<br>Forks: 3064",
+      "contentSnippet": "Language: Python\nStars: 21142\nForks: 3064",
+      "creator": "andrewyng",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/8cd322e611ed8905a7d0b4da9d21ae5876e341946fa33dd37bb19423b2c26316/jundot/omlx\" referrerpolicy=\"no-referrer\"><br>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br><br>Language: Python<br>Stars: 24636<br>Forks: 2372",
+      "contentSnippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\nLanguage: Python\nStars: 24636\nForks: 2372",
+      "creator": "jundot",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5\" referrerpolicy=\"no-referrer\"><br>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.<br><br>Language: TypeScript<br>Stars: 32348<br>Forks: 2748",
+      "contentSnippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nLanguage: TypeScript\nStars: 32348\nForks: 2748",
+      "creator": "Infisical",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c546d52fecd82dbe04193db15ab3f568e8e0eb090689b523b941256b1ae18e0e/ChromeDevTools/chrome-devtools-mcp\" referrerpolicy=\"no-referrer\"><br>Chrome DevTools for coding agents<br><br>Language: TypeScript<br>Stars: 61214<br>Forks: 5058",
+      "contentSnippet": "Chrome DevTools for coding agents\nLanguage: TypeScript\nStars: 61214\nForks: 5058",
+      "creator": "ChromeDevTools",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "debpalash/VoiceStudio",
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc\" referrerpolicy=\"no-referrer\"><br>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.<br><br>Language: Python<br>Stars: 124001<br>Forks: 13904",
+      "contentSnippet": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\nLanguage: Python\nStars: 124001\nForks: 13904",
+      "creator": "debpalash",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "RinDig/icm-architect",
+      "link": "https://github.com/RinDig/icm-architect",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/95e8d54199fd4cb1c666173a8b1fb7c06aa6ae2fe0373cfd49c8b2b5226bd7d4/RinDig/icm-architect\" referrerpolicy=\"no-referrer\"><br>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one<br><br>Language: Python<br>Stars: 6794<br>Forks: 578",
+      "contentSnippet": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\nLanguage: Python\nStars: 6794\nForks: 578",
+      "creator": "RinDig",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/9c62ba5b49df28be2e6cdca6c01cfebf988f0e65b42408729d2e4f68e5330606/unslothai/unsloth\" referrerpolicy=\"no-referrer\"><br>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.<br><br>Language: Python<br>Stars: 81491<br>Forks: 7693",
+      "contentSnippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nLanguage: Python\nStars: 81491\nForks: 7693",
+      "creator": "unslothai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 18857<br>Forks: 1368",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 18857\nForks: 1368",
+      "creator": "thesysdev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ArnasDon/wacrm",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d6d608f3c996f581c09fbb42ebd98b3364e4de3e573f13bda9d38b6c8ed2d685/ArnasDon/wacrm\" referrerpolicy=\"no-referrer\"><br>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.<br><br>Language: TypeScript<br>Stars: 3445<br>Forks: 7396",
+      "contentSnippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.\nLanguage: TypeScript\nStars: 3445\nForks: 7396",
+      "creator": "ArnasDon",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/609f72dc8e0638a1368eea8700d1473907e50a654b307bfe127b1c12325edf85/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 7528<br>Forks: 1513",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 7528\nForks: 1513",
+      "creator": "BitterSecurity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-06T14:54:17.828Z"
+}

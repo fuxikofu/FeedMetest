@@ -1,0 +1,309 @@
+{
+  "sourceUrl": "https://hnrss.org/best",
+  "title": "Hacker News: Best",
+  "description": "Hacker News RSS",
+  "link": "https://news.ycombinator.com/best",
+  "items": [
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
+      "isoDate": "2026-12-06T05:37:18.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p>\n<p>Points: 277</p>\n<p># Comments: 69</p>\n",
+      "contentSnippet": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\nComments URL: https://news.ycombinator.com/item?id=50781297\nPoints: 277\n# Comments: 69",
+      "creator": "weeha",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
+      "isoDate": "2026-12-06T04:03:56.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 305</p>\n<p># Comments: 93</p>\n",
+      "contentSnippet": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/\nComments URL: https://news.ycombinator.com/item?id=50780836\nPoints: 305\n# Comments: 93",
+      "creator": "gmays",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
+      "isoDate": "2026-12-06T00:06:28.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779419\">https://news.ycombinator.com/item?id=50779419</a></p>\n<p>Points: 406</p>\n<p># Comments: 134</p>\n",
+      "contentSnippet": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\nComments URL: https://news.ycombinator.com/item?id=50779419\nPoints: 406\n# Comments: 134",
+      "creator": "tosh",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "pubDate": "Sat, 05 Dec 2026 21:37:19 +0000",
+      "isoDate": "2026-12-05T21:37:19.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://toolbox.rss.here.now/\">https://toolbox.rss.here.now/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778105\">https://news.ycombinator.com/item?id=50778105</a></p>\n<p>Points: 323</p>\n<p># Comments: 114</p>\n",
+      "contentSnippet": "Article URL: https://toolbox.rss.here.now/\nComments URL: https://news.ycombinator.com/item?id=50778105\nPoints: 323\n# Comments: 114",
+      "creator": "DeepLogin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "link": "https://www.openbridge.no",
+      "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
+      "isoDate": "2026-12-05T21:31:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.openbridge.no\">https://www.openbridge.no</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778049\">https://news.ycombinator.com/item?id=50778049</a></p>\n<p>Points: 375</p>\n<p># Comments: 88</p>\n",
+      "contentSnippet": "Article URL: https://www.openbridge.no\nComments URL: https://news.ycombinator.com/item?id=50778049\nPoints: 375\n# Comments: 88",
+      "creator": "starkparker",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "pubDate": "Sat, 05 Dec 2026 20:43:01 +0000",
+      "isoDate": "2026-12-05T20:43:01.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals\">https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50777628\">https://news.ycombinator.com/item?id=50777628</a></p>\n<p>Points: 377</p>\n<p># Comments: 253</p>\n",
+      "contentSnippet": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals\nComments URL: https://news.ycombinator.com/item?id=50777628\nPoints: 377\n# Comments: 253",
+      "creator": "eatitraw",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "pubDate": "Sat, 05 Dec 2026 19:30:07 +0000",
+      "isoDate": "2026-12-05T19:30:07.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blog.ovalerio.net/archives/3359\">https://blog.ovalerio.net/archives/3359</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776982\">https://news.ycombinator.com/item?id=50776982</a></p>\n<p>Points: 343</p>\n<p># Comments: 284</p>\n",
+      "contentSnippet": "Article URL: https://blog.ovalerio.net/archives/3359\nComments URL: https://news.ycombinator.com/item?id=50776982\nPoints: 343\n# Comments: 284",
+      "creator": "brazukadev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
+      "isoDate": "2026-12-05T17:37:21.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.int08h.com/post/how-cooked-are-your-keys/\">https://www.int08h.com/post/how-cooked-are-your-keys/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775795\">https://news.ycombinator.com/item?id=50775795</a></p>\n<p>Points: 365</p>\n<p># Comments: 197</p>\n",
+      "contentSnippet": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/\nComments URL: https://news.ycombinator.com/item?id=50775795\nPoints: 365\n# Comments: 197",
+      "creator": "int08h",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "isoDate": "2026-12-05T17:22:31.000Z",
+      "content": "\n<p><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" rel=\"nofollow\">https://openai.com/index/joint-statement-recent-advances-cry...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775641\">https://news.ycombinator.com/item?id=50775641</a></p>\n<p>Points: 1161</p>\n<p># Comments: 773</p>\n",
+      "contentSnippet": "https://openai.com/index/joint-statement-recent-advances-cry...\nComments URL: https://news.ycombinator.com/item?id=50775641\nPoints: 1161\n# Comments: 773",
+      "creator": "aghuang",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
+      "isoDate": "2026-12-05T15:38:36.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 446</p>\n<p># Comments: 152</p>\n",
+      "contentSnippet": "Article URL: https://mistral.ai/products/vibe/\nComments URL: https://news.ycombinator.com/item?id=50774578\nPoints: 446\n# Comments: 152",
+      "creator": "doener",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
+      "isoDate": "2026-12-05T12:51:07.000Z",
+      "content": "\n<p><a href=\"https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://www.undeadly.org/cgi?action=article;sid=202612051219...</a><p><a href=\"https://web.archive.org/web/20261205154533/https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://web.archive.org/web/20261205154533/https://www.undea...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772977\">https://news.ycombinator.com/item?id=50772977</a></p>\n<p>Points: 612</p>\n<p># Comments: 318</p>\n",
+      "contentSnippet": "https://www.undeadly.org/cgi?action=article;sid=202612051219...\nhttps://web.archive.org/web/20261205154533/https://www.undea...\nComments URL: https://news.ycombinator.com/item?id=50772977\nPoints: 612\n# Comments: 318",
+      "creator": "throw0101d",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
+      "isoDate": "2026-12-05T10:41:53.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://tornikeo.com/your-attention-costs-100k/\">https://tornikeo.com/your-attention-costs-100k/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772169\">https://news.ycombinator.com/item?id=50772169</a></p>\n<p>Points: 1189</p>\n<p># Comments: 483</p>\n",
+      "contentSnippet": "Article URL: https://tornikeo.com/your-attention-costs-100k/\nComments URL: https://news.ycombinator.com/item?id=50772169\nPoints: 1189\n# Comments: 483",
+      "creator": "tornikeo",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "pubDate": "Sat, 05 Dec 2026 08:00:58 +0000",
+      "isoDate": "2026-12-05T08:00:58.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278\">https://calmatters.digitaldemocracy.org/bills/b-29278</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771319\">https://news.ycombinator.com/item?id=50771319</a></p>\n<p>Points: 685</p>\n<p># Comments: 394</p>\n",
+      "contentSnippet": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278\nComments URL: https://news.ycombinator.com/item?id=50771319\nPoints: 685\n# Comments: 394",
+      "creator": "DeepLogin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "pubDate": "Sat, 05 Dec 2026 06:44:19 +0000",
+      "isoDate": "2026-12-05T06:44:19.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770970\">https://news.ycombinator.com/item?id=50770970</a></p>\n<p>Points: 847</p>\n<p># Comments: 455</p>\n",
+      "contentSnippet": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\nComments URL: https://news.ycombinator.com/item?id=50770970\nPoints: 847\n# Comments: 455",
+      "creator": "DeepLogin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "pubDate": "Sat, 05 Dec 2026 05:29:40 +0000",
+      "isoDate": "2026-12-05T05:29:40.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://microsoft.github.io/FreeHand/\">https://microsoft.github.io/FreeHand/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770612\">https://news.ycombinator.com/item?id=50770612</a></p>\n<p>Points: 411</p>\n<p># Comments: 196</p>\n",
+      "contentSnippet": "Article URL: https://microsoft.github.io/FreeHand/\nComments URL: https://news.ycombinator.com/item?id=50770612\nPoints: 411\n# Comments: 196",
+      "creator": "jhack",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "pubDate": "Sat, 05 Dec 2026 01:02:50 +0000",
+      "isoDate": "2026-12-05T01:02:50.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://andonlabs.com/evals/mmm-bench\">https://andonlabs.com/evals/mmm-bench</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50769052\">https://news.ycombinator.com/item?id=50769052</a></p>\n<p>Points: 274</p>\n<p># Comments: 190</p>\n",
+      "contentSnippet": "Article URL: https://andonlabs.com/evals/mmm-bench\nComments URL: https://news.ycombinator.com/item?id=50769052\nPoints: 274\n# Comments: 190",
+      "creator": "lukaspetersson",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "link": "https://echo.ls/dots-cwc/",
+      "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
+      "isoDate": "2026-12-05T00:32:42.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://echo.ls/dots-cwc/\">https://echo.ls/dots-cwc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50768834\">https://news.ycombinator.com/item?id=50768834</a></p>\n<p>Points: 805</p>\n<p># Comments: 421</p>\n",
+      "contentSnippet": "Article URL: https://echo.ls/dots-cwc/\nComments URL: https://news.ycombinator.com/item?id=50768834\nPoints: 805\n# Comments: 421",
+      "creator": "maplet",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
+      "isoDate": "2026-12-04T22:28:51.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Points: 350</p>\n<p># Comments: 120</p>\n",
+      "contentSnippet": "Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\nComments URL: https://news.ycombinator.com/item?id=50767789\nPoints: 350\n# Comments: 120",
+      "creator": "lumpa",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
+      "isoDate": "2026-12-04T21:25:29.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767100\">https://news.ycombinator.com/item?id=50767100</a></p>\n<p>Points: 511</p>\n<p># Comments: 231</p>\n",
+      "contentSnippet": "Article URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\nComments URL: https://news.ycombinator.com/item?id=50767100\nPoints: 511\n# Comments: 231",
+      "creator": "arto",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
+      "isoDate": "2026-12-04T18:03:19.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">https://spectrum.ieee.org/anthropic-ipo-security</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764475\">https://news.ycombinator.com/item?id=50764475</a></p>\n<p>Points: 404</p>\n<p># Comments: 241</p>\n",
+      "contentSnippet": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 404\n# Comments: 241",
+      "creator": "speckx",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
+      "isoDate": "2026-12-04T17:56:12.000Z",
+      "content": "\n<p><a href=\"https://oaklandside.org/2026/06/15/pratum-eviction-occult-books-for-sale-oakland/\" rel=\"nofollow\">https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...</a><p><a href=\"https://oaklandside.org/2026/07/29/sold-oakland-bookseller-eviction-los-angeles-wuum/\" rel=\"nofollow\">https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764364\">https://news.ycombinator.com/item?id=50764364</a></p>\n<p>Points: 272</p>\n<p># Comments: 78</p>\n",
+      "contentSnippet": "https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...\nhttps://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...\nComments URL: https://news.ycombinator.com/item?id=50764364\nPoints: 272\n# Comments: 78",
+      "creator": "gnabgib",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "link": "https://blesswrong.com",
+      "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
+      "isoDate": "2026-12-04T17:48:54.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 588</p>\n<p># Comments: 475</p>\n",
+      "contentSnippet": "Article URL: https://blesswrong.com\nComments URL: https://news.ycombinator.com/item?id=50764235\nPoints: 588\n# Comments: 475",
+      "creator": "rachelshu",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "pubDate": "Fri, 04 Dec 2026 16:03:19 +0000",
+      "isoDate": "2026-12-04T16:03:19.000Z",
+      "content": "\n<p>Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory.<p>Beyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings.<p>You can test it locally in your browser at <a href=\"https://weavon.org/playground\" rel=\"nofollow\">https://weavon.org/playground</a> or install the CLI with `curl -fsSL <a href=\"https://weavon.org/install.sh\" rel=\"nofollow\">https://weavon.org/install.sh</a> | sh`. Benchmarks and docs are at <a href=\"https://weavon.org\" rel=\"nofollow\">https://weavon.org</a>.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762625\">https://news.ycombinator.com/item?id=50762625</a></p>\n<p>Points: 348</p>\n<p># Comments: 165</p>\n",
+      "contentSnippet": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.\nPandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory.\nBeyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings.\nYou can test it locally in your browser at https://weavon.org/playground or install the CLI with `curl -fsSL https://weavon.org/install.sh | sh`. Benchmarks and docs are at https://weavon.org.\nComments URL: https://news.ycombinator.com/item?id=50762625\nPoints: 348\n# Comments: 165",
+      "creator": "deyvium",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "link": "https://an.dywa.ng/ecc.html",
+      "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
+      "isoDate": "2026-12-04T16:00:11.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 988</p>\n<p># Comments: 674</p>\n",
+      "contentSnippet": "Article URL: https://an.dywa.ng/ecc.html\nComments URL: https://news.ycombinator.com/item?id=50762585\nPoints: 988\n# Comments: 674",
+      "creator": "cbeuw",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "HN Jobs Trends",
+      "link": "https://hnjobs.mathieularose.com/",
+      "pubDate": "Fri, 04 Dec 2026 15:57:57 +0000",
+      "isoDate": "2026-12-04T15:57:57.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://hnjobs.mathieularose.com/\">https://hnjobs.mathieularose.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762554\">https://news.ycombinator.com/item?id=50762554</a></p>\n<p>Points: 344</p>\n<p># Comments: 192</p>\n",
+      "contentSnippet": "Article URL: https://hnjobs.mathieularose.com/\nComments URL: https://news.ycombinator.com/item?id=50762554\nPoints: 344\n# Comments: 192",
+      "creator": "rzk",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "link": "https://cleanyour.tv",
+      "pubDate": "Fri, 04 Dec 2026 15:44:29 +0000",
+      "isoDate": "2026-12-04T15:44:29.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 601</p>\n<p># Comments: 204</p>\n",
+      "contentSnippet": "Article URL: https://cleanyour.tv\nComments URL: https://news.ycombinator.com/item?id=50762368\nPoints: 601\n# Comments: 204",
+      "creator": "kls0e",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Owls in Towels",
+      "link": "https://owlsintowels.org/",
+      "pubDate": "Fri, 04 Dec 2026 14:55:21 +0000",
+      "isoDate": "2026-12-04T14:55:21.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://owlsintowels.org/\">https://owlsintowels.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50761662\">https://news.ycombinator.com/item?id=50761662</a></p>\n<p>Points: 553</p>\n<p># Comments: 53</p>\n",
+      "contentSnippet": "Article URL: https://owlsintowels.org/\nComments URL: https://news.ycombinator.com/item?id=50761662\nPoints: 553\n# Comments: 53",
+      "creator": "jjgreen",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Richest 0.01% of Americans now hold more than in 1929",
+      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "pubDate": "Fri, 04 Dec 2026 14:37:23 +0000",
+      "isoDate": "2026-12-04T14:37:23.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\">https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50761388\">https://news.ycombinator.com/item?id=50761388</a></p>\n<p>Points: 589</p>\n<p># Comments: 461</p>\n",
+      "contentSnippet": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j\nComments URL: https://news.ycombinator.com/item?id=50761388\nPoints: 589\n# Comments: 461",
+      "creator": "afavour",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "pubDate": "Fri, 04 Dec 2026 13:35:38 +0000",
+      "isoDate": "2026-12-04T13:35:38.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\">https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760520\">https://news.ycombinator.com/item?id=50760520</a></p>\n<p>Points: 616</p>\n<p># Comments: 350</p>\n",
+      "contentSnippet": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/\nComments URL: https://news.ycombinator.com/item?id=50760520\nPoints: 616\n# Comments: 350",
+      "creator": "sheep1165",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Why aren't we working less?",
+      "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "pubDate": "Fri, 04 Dec 2026 13:21:58 +0000",
+      "isoDate": "2026-12-04T13:21:58.000Z",
+      "content": "\n<p>Article URL: <a href=\"https://teodordermendzhiev.com/writing/why-arent-we-working-less/\">https://teodordermendzhiev.com/writing/why-arent-we-working-less/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50760374\">https://news.ycombinator.com/item?id=50760374</a></p>\n<p>Points: 365</p>\n<p># Comments: 515</p>\n",
+      "contentSnippet": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/\nComments URL: https://news.ycombinator.com/item?id=50760374\nPoints: 365\n# Comments: 515",
+      "creator": "tdermendjiev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-06T14:54:14.277Z"
+}
