@@ -1,0 +1,159 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a4c4ae72ba326dec056f7091a629e7bd454fece8c61a75a621ff75ac82786f60/mksglu/context-mode\" referrerpolicy=\"no-referrer\"><br>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br><br>Language: JavaScript<br>Stars: 36708<br>Forks: 2486",
+      "contentSnippet": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\nLanguage: JavaScript\nStars: 36708\nForks: 2486",
+      "creator": "mksglu",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "cloudflare/security-audit-skill",
+      "link": "https://github.com/cloudflare/security-audit-skill",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/24972b7fac58d4d01d277ba4c87d42cfc706ef1de1ed6ffd18b96e9452b988d7/cloudflare/security-audit-skill\" referrerpolicy=\"no-referrer\"><br>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings<br><br>Language: JavaScript<br>Stars: 85114<br>Forks: 5865",
+      "contentSnippet": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\nLanguage: JavaScript\nStars: 85114\nForks: 5865",
+      "creator": "cloudflare",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653\" referrerpolicy=\"no-referrer\"><br>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica<br><br>Language: Python<br>Stars: 22984<br>Forks: 2214",
+      "contentSnippet": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nLanguage: Python\nStars: 22984\nForks: 2214",
+      "creator": "langbot-app",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417\" referrerpolicy=\"no-referrer\"><br>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.<br><br>Language: TypeScript<br>Stars: 92900<br>Forks: 14583",
+      "contentSnippet": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nLanguage: TypeScript\nStars: 92900\nForks: 14583",
+      "creator": "koala73",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "KKKKhazix/khazix-skills",
+      "link": "https://github.com/KKKKhazix/khazix-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7e8560c5e6a0b7175f132e2bdfc01e3ccd3c0dd717b10b1c66d2a2bcd5cbac76/KKKKhazix/khazix-skills\" referrerpolicy=\"no-referrer\"><br>数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents<br><br>Language: Python<br>Stars: 23442<br>Forks: 2474",
+      "contentSnippet": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents\nLanguage: Python\nStars: 23442\nForks: 2474",
+      "creator": "KKKKhazix",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "hindsightai/hindsight",
+      "link": "https://github.com/hindsightai/hindsight",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e4843b481e40ae09cac80f78dc3828ada567cc627e0313670cdd5cbedbc3cac5/hindsightai/hindsight\" referrerpolicy=\"no-referrer\"><br>Hindsight: Agent Memory That Learns<br><br>Language: Python<br>Stars: 70766<br>Forks: 8702",
+      "contentSnippet": "Hindsight: Agent Memory That Learns\nLanguage: Python\nStars: 70766\nForks: 8702",
+      "creator": "hindsightai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "forcedotcom/sf-skills",
+      "link": "https://github.com/forcedotcom/sf-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/06f908379f5a5edf180411fc65f9ad330457a648c6afdc70259b3446117af758/forcedotcom/sf-skills\" referrerpolicy=\"no-referrer\"><br>Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.<br><br>Language: Python<br>Stars: 1500<br>Forks: 539",
+      "contentSnippet": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.\nLanguage: Python\nStars: 1500\nForks: 539",
+      "creator": "forcedotcom",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "MiniMax-AI/minimax-code",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/da03d4a8bff410db395dfac0ae7f85e7ecc81a75faf9f2db7ad1483838fb0d4b/MiniMax-AI/minimax-code\" referrerpolicy=\"no-referrer\"><br>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints<br><br>Language: TypeScript<br>Stars: 3314<br>Forks: 488",
+      "contentSnippet": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints\nLanguage: TypeScript\nStars: 3314\nForks: 488",
+      "creator": "MiniMax-AI",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "MervinPraison/PraisonAI",
+      "link": "https://github.com/MervinPraison/PraisonAI",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/0275566e2b568d22a5866c09731e0a260902b8d6e1cd0c1bff0d240e53c9fbde/MervinPraison/PraisonAI\" referrerpolicy=\"no-referrer\"><br>Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.<br><br>Language: Python<br>Stars: 10029<br>Forks: 1745",
+      "contentSnippet": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.\nLanguage: Python\nStars: 10029\nForks: 1745",
+      "creator": "MervinPraison",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "link": "https://github.com/DietrichGebert/ponytail",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6\" referrerpolicy=\"no-referrer\"><br>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.<br><br>Language: JavaScript<br>Stars: 209315<br>Forks: 12207",
+      "contentSnippet": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\nLanguage: JavaScript\nStars: 209315\nForks: 12207",
+      "creator": "DietrichGebert",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "weave-os/router",
+      "link": "https://github.com/weave-os/router",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f1e77c91ab661264ad24f4001a0397ba99fcd4fd3c383b0e49a683d343ed7bcf/weave-os/router\" referrerpolicy=\"no-referrer\"><br>Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.<br><br>Language: Go<br>Stars: 6000<br>Forks: 303",
+      "contentSnippet": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.\nLanguage: Go\nStars: 6000\nForks: 303",
+      "creator": "weave-os",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/80d8aec7f36bc56cb55f510435bf1da1519e78f0ffc6012fbde4ba07b579c6c4/PathOfBuildingCommunity/PathOfBuilding-PoE2\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Lua<br>Stars: 2089<br>Forks: 607",
+      "contentSnippet": "Language: Lua\nStars: 2089\nForks: 607",
+      "creator": "PathOfBuildingCommunity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/efd823712a4b9a5e41f0a32a3bec1ff4386befac3d3a8cd474dd62ba556debf9/XiaomingX/ai-money-maker-handbook\" referrerpolicy=\"no-referrer\"><br>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.<br><br>Language: CSS<br>Stars: 12083<br>Forks: 1129",
+      "contentSnippet": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.\nLanguage: CSS\nStars: 12083\nForks: 1129",
+      "creator": "XiaomingX",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "zed-industries/gpui",
+      "link": "https://github.com/zed-industries/gpui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ee175466447e74e67a34296d5321f5dae23885f3d2ba660f7763229ffb73f8a1/zed-industries/gpui\" referrerpolicy=\"no-referrer\"><br>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀<br><br>Language: Rust<br>Stars: 5359<br>Forks: 253",
+      "contentSnippet": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nLanguage: Rust\nStars: 5359\nForks: 253",
+      "creator": "zed-industries",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "xtool-org/xtool",
+      "link": "https://github.com/xtool-org/xtool",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f9017515eeeb3f47ed3cec2f172e413445537b24292db53580d53bf673d39c89/xtool-org/xtool\" referrerpolicy=\"no-referrer\"><br>Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.<br><br>Language: Swift<br>Stars: 17440<br>Forks: 1180",
+      "contentSnippet": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.\nLanguage: Swift\nStars: 17440\nForks: 1180",
+      "creator": "xtool-org",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-11T22:40:47.345Z"
+}

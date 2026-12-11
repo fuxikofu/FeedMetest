@@ -1,0 +1,189 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/fb1fed9301f919f1a26f18a4a03444961bc1a0e7e280312d8de845f3813223ab/magnitudedev/magnitude\" referrerpolicy=\"no-referrer\"><br>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.<br><br>Language: Rust<br>Stars: 17522<br>Forks: 1491",
+      "contentSnippet": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\nLanguage: Rust\nStars: 17522\nForks: 1491",
+      "creator": "magnitudedev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/528ab83dc0aa60bb1b923ab04780d34d61d9267d87c31988deb5fcd8006eee90/jesdga95/basalt\" referrerpolicy=\"no-referrer\"><br>Local inference engine optimized for NVIDIA Blackwell<br><br>Language: C++<br>Stars: 6093<br>Forks: 1115",
+      "contentSnippet": "Local inference engine optimized for NVIDIA Blackwell\nLanguage: C++\nStars: 6093\nForks: 1115",
+      "creator": "jesdga95",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 22755<br>Forks: 1764",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 22755\nForks: 1764",
+      "creator": "thesysdev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Niko1221/Strata",
+      "link": "https://github.com/Niko1221/Strata",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a0cd064e7be8242e9cf69445025b7be46cd93fc4575791d0038296019c0283ff/Niko1221/Strata\" referrerpolicy=\"no-referrer\"><br>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.<br><br>Language: C++<br>Stars: 60642<br>Forks: 6990",
+      "contentSnippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nLanguage: C++\nStars: 60642\nForks: 6990",
+      "creator": "Niko1221",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/2d69205c93e1d917bfbb5dc77e4a1bd56b0d32503eb8177b92cff97cb0f70e01/andrewyng/openworker\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Python<br>Stars: 23192<br>Forks: 3429",
+      "contentSnippet": "Language: Python\nStars: 23192\nForks: 3429",
+      "creator": "andrewyng",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b355e81cc44fa2be6a6960315bb5a9f9ea3a69922c575fd6356207f3a4faa41d/VoltAgent/awesome-design-md\" referrerpolicy=\"no-referrer\"><br>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.<br><br>Language: Unknown<br>Stars: 139163<br>Forks: 15156",
+      "contentSnippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\nLanguage: Unknown\nStars: 139163\nForks: 15156",
+      "creator": "VoltAgent",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4bb043ae4ab2f60f2ff4db59d3316753b6cb51df8eb9cddf2afbfefdfb0c6774/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 11011<br>Forks: 2020",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 11011\nForks: 2020",
+      "creator": "BitterSecurity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/97ebec0d8957d5116a016b3c3b6e31cd7cf34803c69089b4c5173d04cc1a480f/jundot/omlx\" referrerpolicy=\"no-referrer\"><br>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br><br>Language: Python<br>Stars: 25475<br>Forks: 2634",
+      "contentSnippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\nLanguage: Python\nStars: 25475\nForks: 2634",
+      "creator": "jundot",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5\" referrerpolicy=\"no-referrer\"><br>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.<br><br>Language: TypeScript<br>Stars: 33766<br>Forks: 2937",
+      "contentSnippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nLanguage: TypeScript\nStars: 33766\nForks: 2937",
+      "creator": "Infisical",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653\" referrerpolicy=\"no-referrer\"><br>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica<br><br>Language: Python<br>Stars: 22984<br>Forks: 2214",
+      "contentSnippet": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nLanguage: Python\nStars: 22984\nForks: 2214",
+      "creator": "langbot-app",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ArnasDon/wacrm",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/eb0d3fe6dd5010a3d2fc0883f2d0fe1a075869cc5500327527c97db26350e920/ArnasDon/wacrm\" referrerpolicy=\"no-referrer\"><br>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.<br><br>Language: TypeScript<br>Stars: 4392<br>Forks: 7896",
+      "contentSnippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.\nLanguage: TypeScript\nStars: 4392\nForks: 7896",
+      "creator": "ArnasDon",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/12422faf709ba0ff8777aca7ae809e1ca902062ad397aa2ce15a7aa82e6c8d7f/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 175668<br>Forks: 11318",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 175668\nForks: 11318",
+      "creator": "stablyai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/076193235df4fd79854e2c6536a4f7f747e9a2cfa10c8622d3ba382e0b5af159/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 92355<br>Forks: 39886",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 92355\nForks: 39886",
+      "creator": "bitcoin",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jackwener/OpenCLI",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ab1e029c68486a31f76afa41e9ef0b30445a48cb2fea862f9eff9dbb278d9f8a/jackwener/OpenCLI\" referrerpolicy=\"no-referrer\"><br>Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.<br><br>Language: JavaScript<br>Stars: 33164<br>Forks: 3331",
+      "contentSnippet": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.\nLanguage: JavaScript\nStars: 33164\nForks: 3331",
+      "creator": "jackwener",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/39986dcc910ce77f2f6ac875953411e8c186275e95b8614815ed62e6a0fb642e/unslothai/unsloth\" referrerpolicy=\"no-referrer\"><br>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.<br><br>Language: Python<br>Stars: 83398<br>Forks: 8028",
+      "contentSnippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nLanguage: Python\nStars: 83398\nForks: 8028",
+      "creator": "unslothai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "ethanplusai/sellbird",
+      "link": "https://github.com/ethanplusai/sellbird",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1179388779/b77265fd-58b6-4840-94e8-32f7f5d93c4f\" referrerpolicy=\"no-referrer\"><br>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.<br><br>Language: Python<br>Stars: 10589<br>Forks: 2111",
+      "contentSnippet": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.\nLanguage: Python\nStars: 10589\nForks: 2111",
+      "creator": "ethanplusai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "dmtrKovalenko/fframes",
+      "link": "https://github.com/dmtrKovalenko/fframes",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ff16341812f7498038a5ce04ffb9782549f1dac2181450552b226b54e70088d7/dmtrKovalenko/fframes\" referrerpolicy=\"no-referrer\"><br>programmatic video rendering framework that is actually fast<br><br>Language: Rust<br>Stars: 6764<br>Forks: 226",
+      "contentSnippet": "programmatic video rendering framework that is actually fast\nLanguage: Rust\nStars: 6764\nForks: 226",
+      "creator": "dmtrKovalenko",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "figma/mcp-server-guide",
+      "link": "https://github.com/figma/mcp-server-guide",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/621c2f881117277ffa2ffbafb613130e894edfba71b3beddb1ca701410d05171/figma/mcp-server-guide\" referrerpolicy=\"no-referrer\"><br>A guide on how to use the Figma MCP server<br><br>Language: Python<br>Stars: 2601<br>Forks: 301",
+      "contentSnippet": "A guide on how to use the Figma MCP server\nLanguage: Python\nStars: 2601\nForks: 301",
+      "creator": "figma",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-11T22:40:50.514Z"
+}
