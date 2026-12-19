@@ -1,0 +1,169 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/75ed7d6dd8b4ed935599447dbe8b6bca882596b9b3500b538f4374f5667d4d12/BitterSecurity/Decepticon\" referrerpolicy=\"no-referrer\"><br>Autonomous Hacking Agent for Red Team<br><br>Language: Python<br>Stars: 20042<br>Forks: 3367",
+      "contentSnippet": "Autonomous Hacking Agent for Red Team\nLanguage: Python\nStars: 20042\nForks: 3367",
+      "creator": "BitterSecurity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "twobirdsfly/Hentai-Park",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e9adfe9f772cd811c94b68ff8709403ad6d35382118d2776b16f5983d5e3e05a/twobirdsfly/Hentai-Park\" referrerpolicy=\"no-referrer\"><br>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls<br><br>Language: TypeScript<br>Stars: 19942<br>Forks: 2026",
+      "contentSnippet": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\nLanguage: TypeScript\nStars: 19942\nForks: 2026",
+      "creator": "twobirdsfly",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/249be92a74fddd747a9bee5e7f01cc6b42a325c5a959f696ff38e0a08ca38a20/mksglu/context-mode\" referrerpolicy=\"no-referrer\"><br>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br><br>Language: JavaScript<br>Stars: 42552<br>Forks: 2800",
+      "contentSnippet": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\nLanguage: JavaScript\nStars: 42552\nForks: 2800",
+      "creator": "mksglu",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "openai/plugins",
+      "link": "https://github.com/openai/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/18dbc996fd8413f4879680abc207972a7ab6c42ac00feed5903a1048f46cc99c/openai/plugins\" referrerpolicy=\"no-referrer\"><br>OpenAI Plugins<br><br>Language: JavaScript<br>Stars: 12044<br>Forks: 1412",
+      "contentSnippet": "OpenAI Plugins\nLanguage: JavaScript\nStars: 12044\nForks: 1412",
+      "creator": "openai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653\" referrerpolicy=\"no-referrer\"><br>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica<br><br>Language: Python<br>Stars: 25859<br>Forks: 2404",
+      "contentSnippet": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica\nLanguage: Python\nStars: 25859\nForks: 2404",
+      "creator": "langbot-app",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "link": "https://github.com/Ray-lea/Argus",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1415551131/a125a60a-a017-4ffe-92c7-a21cd426dc83\" referrerpolicy=\"no-referrer\"><br>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.<br><br>Language: Rust<br>Stars: 26268<br>Forks: 897",
+      "contentSnippet": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\nLanguage: Rust\nStars: 26268\nForks: 897",
+      "creator": "Ray-lea",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "zed-industries/gpui",
+      "link": "https://github.com/zed-industries/gpui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/d158d6f8b3a24e99eef5faa5267984d05940eca6ab8f190428a37d2974034da0/zed-industries/gpui\" referrerpolicy=\"no-referrer\"><br>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀<br><br>Language: Rust<br>Stars: 7783<br>Forks: 353",
+      "contentSnippet": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\nLanguage: Rust\nStars: 7783\nForks: 353",
+      "creator": "zed-industries",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59\" referrerpolicy=\"no-referrer\"><br>from vibe coding to agentic engineering - practice makes claude perfect<br><br>Language: HTML<br>Stars: 73653<br>Forks: 7149",
+      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nLanguage: HTML\nStars: 73653\nForks: 7149",
+      "creator": "shanraisshan",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c9eef86c13ff71fba95a34c674d891492047b6b235df6c174993ccf151378c3d/PathOfBuildingCommunity/PathOfBuilding-PoE2\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Lua<br>Stars: 2342<br>Forks: 650",
+      "contentSnippet": "Language: Lua\nStars: 2342\nForks: 650",
+      "creator": "PathOfBuildingCommunity",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/17d6379ef601b2b351d87e6b7c028ccb0629b8fd4d16de1513c88c5f76208327/magnitudedev/magnitude\" referrerpolicy=\"no-referrer\"><br>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.<br><br>Language: Rust<br>Stars: 22397<br>Forks: 1855",
+      "contentSnippet": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.\nLanguage: Rust\nStars: 22397\nForks: 1855",
+      "creator": "magnitudedev",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "koala73/worldmonitor",
+      "link": "https://github.com/koala73/worldmonitor",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417\" referrerpolicy=\"no-referrer\"><br>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.<br><br>Language: TypeScript<br>Stars: 95605<br>Forks: 14635",
+      "contentSnippet": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nLanguage: TypeScript\nStars: 95605\nForks: 14635",
+      "creator": "koala73",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "NousResearch/hermes-agent",
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/de0b1a4062fb6b618bb8f419d8f4413335f76daaa73263b50048b16ce61cea52/NousResearch/hermes-agent\" referrerpolicy=\"no-referrer\"><br>The agent that grows with you<br><br>Language: Python<br>Stars: 274301<br>Forks: 62673",
+      "contentSnippet": "The agent that grows with you\nLanguage: Python\nStars: 274301\nForks: 62673",
+      "creator": "NousResearch",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/4db00664b1a1e2fb34fefd61e271bdb149d32dcc0c70fd32599ba0b0b5031892/Leonxlnx/cinetic\" referrerpolicy=\"no-referrer\"><br>Cinematic launch films and motion design from code, directed by your coding agent.<br><br>Language: TypeScript<br>Stars: 4146<br>Forks: 284",
+      "contentSnippet": "Cinematic launch films and motion design from code, directed by your coding agent.\nLanguage: TypeScript\nStars: 4146\nForks: 284",
+      "creator": "Leonxlnx",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "shiyu-coder/Kronos",
+      "link": "https://github.com/shiyu-coder/Kronos",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/0b26a33280dd894f9c78c6f2bd4a3ad27e9a20d506fa035c82465e8521e66987/shiyu-coder/Kronos\" referrerpolicy=\"no-referrer\"><br>Kronos: A Foundation Model for the Language of Financial Markets<br><br>Language: Python<br>Stars: 50160<br>Forks: 8241",
+      "contentSnippet": "Kronos: A Foundation Model for the Language of Financial Markets\nLanguage: Python\nStars: 50160\nForks: 8241",
+      "creator": "shiyu-coder",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/dafd86cd6d337a860fecd653dc9dbc545a0508383ae573122f4fbb829c876cc8/jesdga95/basalt\" referrerpolicy=\"no-referrer\"><br>Local inference engine optimized for NVIDIA Blackwell<br><br>Language: C++<br>Stars: 8333<br>Forks: 1352",
+      "contentSnippet": "Local inference engine optimized for NVIDIA Blackwell\nLanguage: C++\nStars: 8333\nForks: 1352",
+      "creator": "jesdga95",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b9b79ca0ca479bbd4f72a6815579fcb9e992e74975f1412d9c2ef67afd947c5c/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 194670<br>Forks: 12585",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 194670\nForks: 12585",
+      "creator": "stablyai",
+      "summary": "无法生成摘要。AI 模型暂时不可用。"
+    }
+  ],
+  "lastUpdated": "2026-12-19T03:11:47.506Z"
+}
